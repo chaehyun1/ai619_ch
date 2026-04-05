@@ -1,0 +1,4 @@
+data_dir: ./data
+bundle_dir: ./bundles
+output_dir: ./results/${tool.name}/${now:%Y-%m-%d_%H-%M-%S}
+msd_data_dir: ${paths.data_dir}/msd
