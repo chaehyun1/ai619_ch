@@ -26,5 +26,10 @@
       "@seg_pancreas"
     ],
     "notes": ["Requires a 3D abdominal CT NIfTI volume."]
+  },
+  "runtime": {
+    "host_compatible": ["gpu"],
+    "requires_gpu": true,
+    "allow_cpu_fallback": false
   }
 }

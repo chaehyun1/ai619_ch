@@ -26,5 +26,10 @@
       "@seg_brain"
     ],
     "notes": ["Requires a 4-channel (T1, T1ce, T2, FLAIR) BraTS MRI NIfTI volume."]
+  },
+  "runtime": {
+    "host_compatible": ["gpu"],
+    "requires_gpu": true,
+    "allow_cpu_fallback": false
   }
 }
