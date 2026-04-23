@@ -33,6 +33,7 @@
 - preferred accelerator: gpu
 - requires gpu: yes
 - cpu fallback allowed: no
+- estimated runtime: 10 sec
 
 ## Approval policy
 - approval required
